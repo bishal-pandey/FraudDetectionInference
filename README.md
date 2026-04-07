@@ -17,7 +17,6 @@ A real-time fraud detection inference pipeline built with Apache Kafka, XGBoost,
 - [Data Flow](#data-flow)
 - [Model Details](#model-details)
 - [Alert System](#alert-system)
-- [License](#license)
 
 ## 🎯 Overview
 
